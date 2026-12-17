@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Pairs — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brandMark"></span><div><h1>Lantern Pairs</h1><p id="sceneName">Harbor at Dawn</p></div></div>
+    <div id="stats">
+      <div class="stat big"><label>Remaining</label><strong id="remaining">7</strong></div>
+      <div class="stat"><label>Found</label><strong id="foundCount">0 / 7</strong><div id="pips"></div></div>
+      <div class="stat"><label>Time</label><strong id="timer">2:30</strong><div id="timebar"><i id="timefill"></i></div></div>
+      <div class="stat"><label>Score</label><strong id="score">0</strong><small id="streak">streak ×1</small></div>
+      <div class="stat"><label>Best</label><strong id="best">0</strong><small id="difficultyLabel">Normal</small></div>
+    </div>
+    <nav id="actions">
+      <button id="hintBtn" title="Hint (H)">Hint <b id="hintsLeft">3</b></button>
+      <button id="zoomBtn" title="Magnifier (Z)">Zoom</button>
+      <button id="soundBtn" title="Sound on/off">Sound On</button>
+      <button id="pauseBtn" title="Pause (P)">Pause</button>
+      <button id="restartBtn" title="Restart (R)">Restart</button>
+      <button id="menuBtn" title="Level select">Levels</button>
+    </nav>
+  </header>
+  <main id="stageWrap">
+    <canvas id="stage" width="1180" height="500" tabindex="0" aria-label="Two near-identical pictures. Click a difference, or move the crosshair with arrow keys and press Enter."></canvas>
+    <div id="toast" hidden></div>
+    <section id="overlay"></section>
+  </main>
+  <footer id="helpbar">
+    <span><b>Click</b> either picture to mark a difference</span>
+    <span><b>Arrows + Enter</b> keyboard hunt</span>
+    <span><b>H</b> hint · <b>Z</b> zoom · <b>P</b> pause · <b>R</b> restart</span>
+    <span class="warn">Wrong tap: −5s and streak reset</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
